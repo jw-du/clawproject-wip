@@ -1,0 +1,11 @@
+﻿node_modules/
+.pnpm-store/
+dist/
+build/
+.DS_Store
+*.log
+cleaned_data/
+final_report.md
+openclaw-state-*/
+.vscode/
+.env
